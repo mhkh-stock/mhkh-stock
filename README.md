@@ -100,6 +100,8 @@
 | Data Visualisation Storytelling Pack | Dashboard + narrative report — Sutlej Store SAMPLE, PKR 7.83M, June dip −32.3% to Online-led recovery +186.3%, Electronics 58.4% of revenue at the lowest margin | Power BI · Python · Excel | [p32-data-visualisation-storytelling-pack](https://github.com/mhkh-stock/p32-data-visualisation-storytelling-pack) |
 | Tableau Sales Dashboard Pack | First Tableau build — Ravi Traders SAMPLE, 681 lines, net PKR 8.60M, August dip −39.1% to Online-led recovery +57.4%, Electronics 66.7% of revenue at the lowest margin, .twb + Excel twin + 3-page report | Tableau · Python · SQL · SQLite · Excel | [p33-tableau-sales-dashboard-pack](https://github.com/mhkh-stock/p33-tableau-sales-dashboard-pack) |
 | Post-Migration Data Validation Pack | After-move proof — Beas Mart SAMPLE, 900 legacy rows → 890 migrated, 32 defects found exactly as planted, revenue gap PKR −84,745 (−0.88%), verdict NO-GO with money bridge to the rupee | SQL · Python · Excel | [p34-post-migration-data-validation-pack](https://github.com/mhkh-stock/p34-post-migration-data-validation-pack) |
+| Data Cleansing Service Pack | Repeatable service — Indus Traders SAMPLE, 835 rows in → 790 clean, 323 defects re-found exactly as planted, revenue PKR 8.16M → 7.90M, DQ score 97.17% → 99.97% | Python · SQL · SQLite · Excel | [p35-data-cleansing-service-pack](https://github.com/mhkh-stock/p35-data-cleansing-service-pack) |
+| Data Modelling Pack | Business questions → star schema — Khyber Mart SAMPLE, 1,200 lines, PKR 14.78M, SCD Type 2 price history + Type 1 segments, 5 kept queries | SQL · Python · SQLite · Excel | [p36-data-modelling-pack](https://github.com/mhkh-stock/p36-data-modelling-pack) |
 
 ### 🎓 Internship Work — Arch Technologies, Data Science (Month 1)
 
@@ -210,7 +212,7 @@
 
 ## 🔨 Currently Building
 
-- **Flagship 3** — Sales Forecasting & Demand Planning — Phase A done 28 Nov 2026: weekly revenue series from the real Olist history (85 weeks, reconciles to F1's BRL 13,494,400.74), stationarity tested, holdout baseline MAPE 20.56% to beat; Streamlit app + forecast models next, due Fri 18 Dec 2026.
+- **Flagship 3** — Sales Forecasting & Demand Planning — Phase A done 28 Nov 2026: weekly revenue series from the real Olist history (85 weeks, reconciles to F1's BRL 13,494,400.74), stationarity tested, holdout baseline MAPE 20.56% to beat. Phase B block 1 done 29 Nov 2026: rolling-origin backtest (17 origins, error by horizon) — plain naive selected at 21.92% overall MAPE; on the holdout Holt 18.19% and SARIMA 16.95% both beat the 20.56% bar; ETS with seasonality failed (too few cycles, recorded honestly). Streamlit app + forecast next, due Fri 18 Dec 2026.
 - **Next:** Mandi Price Intelligence v3.3 is live and Bijli Map v2.0 is live. Loan Payback Calculator is live on GitHub Pages. Ghar ka Register, Mehngai / Salary / Hostel deploy as soon as a hosting slot frees up.
 
 ## 📫 Contact
