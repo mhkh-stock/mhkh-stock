@@ -102,6 +102,7 @@
 | Post-Migration Data Validation Pack | After-move proof — Beas Mart SAMPLE, 900 legacy rows → 890 migrated, 32 defects found exactly as planted, revenue gap PKR −84,745 (−0.88%), verdict NO-GO with money bridge to the rupee | SQL · Python · Excel | [p34-post-migration-data-validation-pack](https://github.com/mhkh-stock/p34-post-migration-data-validation-pack) |
 | Data Cleansing Service Pack | Repeatable service — Indus Traders SAMPLE, 835 rows in → 790 clean, 323 defects re-found exactly as planted, revenue PKR 8.16M → 7.90M, DQ score 97.17% → 99.97% | Python · SQL · SQLite · Excel | [p35-data-cleansing-service-pack](https://github.com/mhkh-stock/p35-data-cleansing-service-pack) |
 | Data Modelling Pack | Business questions → star schema — Khyber Mart SAMPLE, 1,200 lines, PKR 14.78M, SCD Type 2 price history + Type 1 segments, 5 kept queries | SQL · Python · SQLite · Excel | [p36-data-modelling-pack](https://github.com/mhkh-stock/p36-data-modelling-pack) |
+| Databricks-Style Streaming & Incremental Load Pack | Landing-zone files → micro-batch bronze → incremental merge to silver/gold — Beas Traders SAMPLE, 584 rows in 6 batches, 580 clean in gold, revenue PKR 3.96M, late rows + SCD2 price change handled, per-batch DQ tests | Python · SQL · SQLite · Excel | [p37-databricks-streaming-incremental-load-pack](https://github.com/mhkh-stock/p37-databricks-streaming-incremental-load-pack) |
 
 ### 🎓 Internship Work — Arch Technologies, Data Science (Month 1)
 
@@ -163,6 +164,7 @@
 | SQL Data Transformation | 10 transformation techniques — CASE, CAST, string/date cleaning, NULL rules, ROW_NUMBER dedup, CASE pivot, conditional aggregation, code splitting, full bronze→silver pipeline — 32 SAMPLE orders, PKR 346,800, 206 checks | [mini24-sql-data-transformation](https://github.com/mhkh-stock/mini24-sql-data-transformation) |
 | Data Storytelling & Executive Summary | 10 storytelling techniques — headline numbers, honest caveats, misleading framings corrected, 60-second brief — 1,023 SAMPLE lines, net PKR 8.56M, Q2 +52.18% with margin −7.61 pts, 319 checks | [mini25-data-storytelling-executive-summary](https://github.com/mhkh-stock/mini25-data-storytelling-executive-summary) |
 | Power BI DAX Measures Pack | 10 essential DAX measures — revenue, MoM/YoY, YTD, share, repeat rate, target variance — 550 SAMPLE orders, net PKR 7.72M, YoY +48.09%, every measure SQL-verified, 320 checks | [mini26-powerbi-dax-measures](https://github.com/mhkh-stock/mini26-powerbi-dax-measures) |
+| Python Plotly Interactive Charts | 10 interactive charts — line + range slider, dropdown bar, stacked area, scatter + trendline, sunburst, heatmap, box plot, dual-axis, animated bar race, dashboard combo — Noor Electronics SAMPLE, PKR 124.82M, reconciles exactly with Mini #12, 218 checks | [mini27-python-plotly-interactive-charts](https://github.com/mhkh-stock/mini27-python-plotly-interactive-charts) |
 
 ### 🐍 Foundations
 
@@ -212,7 +214,7 @@
 
 ## 🔨 Currently Building
 
-- **Flagship 3** — Sales Forecasting & Demand Planning — Phase A done 28 Nov 2026: weekly revenue series from the real Olist history (85 weeks, reconciles to F1's BRL 13,494,400.74), stationarity tested, holdout baseline MAPE 20.56% to beat. Phase B block 1 done 29 Nov 2026: rolling-origin backtest (17 origins, error by horizon) — plain naive selected at 21.92% overall MAPE; on the holdout Holt 18.19% and SARIMA 16.95% both beat the 20.56% bar; ETS with seasonality failed (too few cycles, recorded honestly). Streamlit app + forecast next, due Fri 18 Dec 2026.
+- **Flagship 3** — Sales Forecasting & Demand Planning — Phase A done 28 Nov 2026: weekly revenue series from the real Olist history (85 weeks, reconciles to F1's BRL 13,494,400.74), stationarity tested, holdout baseline MAPE 20.56% to beat. Phase B block 1 done 29 Nov 2026: rolling-origin backtest (17 origins, error by horizon) — plain naive selected at 21.92% overall MAPE; on the holdout Holt 18.19% and SARIMA 16.95% both beat the 20.56% bar; ETS with seasonality failed (too few cycles, recorded honestly). Phase C block 1 done 7 Dec 2026: 13-week forecast (20 Aug – 12 Nov 2018) with widening 90% intervals — plain naive total BRL 3,180,782.67; 11 of 74 categories and 7 of 27 states pass the volume gate, splits sum exactly to the total. Stocking memo next, due Fri 18 Dec 2026.
 - **Next:** Mandi Price Intelligence v3.3 is live and Bijli Map v2.0 is live. Loan Payback Calculator is live on GitHub Pages. Ghar ka Register, Mehngai / Salary / Hostel deploy as soon as a hosting slot frees up.
 
 ## 📫 Contact
