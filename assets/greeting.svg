@@ -56,7 +56,7 @@
       <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze"/>
     </text>
     <text x="470" y="140" font-size="19" font-weight="600" fill="#C7D8E0" opacity="1">
-      Nowshera, Pakistan · PKT
+      Peshawar, Pakistan · PKT
       <animate attributeName="opacity" values="0;1" dur="1s" begin="0.3s" fill="freeze"/>
     </text>
   </g>
