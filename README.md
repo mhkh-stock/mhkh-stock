@@ -236,7 +236,7 @@
 
 ## 📫 Contact
 
-[![Email](https://img.shields.io/badge/Email-mhkh3200@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mhkh3200@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-@mhkh--stock-181717?style=flat&logo=github&logoColor=white)](https://github.com/mhkh-stock) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad_Hashir-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hashir-7a6b96384) [![Fiverr](https://img.shields.io/badge/Fiverr-Amazon_VA-1DBF73?style=flat&logo=fiverr&logoColor=white)](https://www.fiverr.com/hashiramazonva)
+[![Email](https://img.shields.io/badge/Email-mhkh3200@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mhkh3200@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-@mhkh--stock-181717?style=flat&logo=github&logoColor=white)](https://github.com/mhkh-stock) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad_Hashir-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hashir-7a6b96384)
 
 *Open to data analyst internships and freelance data work — dashboards, data cleaning, scraping, and automated reporting.*
 
