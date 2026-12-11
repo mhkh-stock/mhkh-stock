@@ -133,7 +133,7 @@
 
 ### 🌐 Live Web Applications — full-stack products
 
-*Complete, working websites — not demos. Each one runs on Node.js + SQLite with zero dependencies, has its own public code, and a live site where one is available, and solves a real Pakistan-specific gap (no equivalent structured, verified directory exists for any of them).*
+*Complete, working websites — not demos. Each one runs on Node.js + SQLite with zero dependencies, has its own public code, and a live site where one is available, each one built for a real Pakistan-specific gap where I could not find a structured, verified equivalent.*
 
 | Project | What it does | Stack | Repo | Live |
 |---------|--------------|-------|------|------|
