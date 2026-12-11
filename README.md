@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <b>Data Analyst</b> · BS Computer Science, UET Peshawar · Nowshera, Pakistan<br/>
+  <b>Data Analyst</b> · BS Computer Science, UET Peshawar · Peshawar, Pakistan<br/>
   I work the full data lifecycle — ingest → store → transform → analyse → visualise → automate —<br/>
   and turn messy business data into decisions a manager can act on.<br/>
   <b>Open to data analyst internships and freelance data work.</b>

@@ -24,7 +24,7 @@ PKT = timezone(timedelta(hours=5))
 PERIODS = {
     "morning": {
         "greeting": "Good morning \U0001f44b",
-        "sub": "Nowshera, Pakistan \u00b7 PKT",
+        "sub": "Peshawar, Pakistan \u00b7 PKT",
         "sky_top": "#FF9A8B",
         "sky_bottom": "#FFD194",
         "text": "#4A2C2A",
@@ -38,7 +38,7 @@ PERIODS = {
     },
     "afternoon": {
         "greeting": "Good afternoon \U0001f44b",
-        "sub": "Nowshera, Pakistan \u00b7 PKT",
+        "sub": "Peshawar, Pakistan \u00b7 PKT",
         "sky_top": "#36D1DC",
         "sky_bottom": "#5B86E5",
         "text": "#FFFFFF",
@@ -52,7 +52,7 @@ PERIODS = {
     },
     "evening": {
         "greeting": "Good evening \U0001f44b",
-        "sub": "Nowshera, Pakistan \u00b7 PKT",
+        "sub": "Peshawar, Pakistan \u00b7 PKT",
         "sky_top": "#FF512F",
         "sky_bottom": "#DD2476",
         "text": "#FFFFFF",
@@ -66,7 +66,7 @@ PERIODS = {
     },
     "night": {
         "greeting": "Good night \U0001f319",
-        "sub": "Nowshera, Pakistan \u00b7 PKT",
+        "sub": "Peshawar, Pakistan \u00b7 PKT",
         "sky_top": "#0F2027",
         "sky_bottom": "#2C5364",
         "text": "#FFFFFF",
