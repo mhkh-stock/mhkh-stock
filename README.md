@@ -110,6 +110,8 @@
 | Automated Report Distribution & Approval Pack | Scheduled distribution — Chenab Wholesale Traders SAMPLE, 12 weekly runs, 10 on time / 1 late / 1 missed, 33 of 36 deliveries sent, sign-off sheet + delivery log + missed-run alerts, 412 checks | Python · SQL · SQLite · Excel | [p41-automated-report-distribution-pack](https://github.com/mhkh-stock/p41-automated-report-distribution-pack) |
 | Databricks-Style Data Quality Monitoring Pack | Ongoing DQ monitoring — Swat Valley Traders SAMPLE, 42 days, 12 weighted rules, avg DQ score 98.97, worst day 91.73 caught next morning, 13 incidents, drift alerts + SLA scorecard, 290 checks | Python · SQL · SQLite · Excel | [p42-databricks-data-quality-monitoring-pack](https://github.com/mhkh-stock/p42-databricks-data-quality-monitoring-pack) |
 | Data Dictionary & Metadata Catalogue Pack | Auto-extracted catalogue — Attock Wholesale Mart SAMPLE, 13 objects / 106 columns, 95.3% defined, 6 PII columns flagged, 5 undocumented legacy fields caught, lineage map, 1,125 checks | Python · SQL · SQLite · Excel | [p43-data-dictionary-metadata-catalogue-pack](https://github.com/mhkh-stock/p43-data-dictionary-metadata-catalogue-pack) |
+| Decision Support / What-If Scenario Pack | Pricing decision modelled — Mianwali General Store SAMPLE, base net PKR 408,867/mo, +10% staged rise → PKR 631,989/mo (+54.6%), sensitivity grids + break-even + staffing guard, 1,435 checks | Python · SQL · SQLite · Excel | [p44-decision-support-whatif-scenario-pack](https://github.com/mhkh-stock/p44-decision-support-whatif-scenario-pack) |
+| dbt-Style Analytics Engineering Pack | dbt concepts on SQLite (real dbt not run, stated) — Mehran Fresh Foods SAMPLE, 11 models staging→marts, 44 schema/singular tests, incremental load idempotent, net PKR 49.58M, 2,588 checks | SQL · Python · SQLite · Excel | [p45-dbt-style-analytics-engineering-pack](https://github.com/mhkh-stock/p45-dbt-style-analytics-engineering-pack) |
 
 ### 🎓 Internship Work — Arch Technologies, Data Science (Month 1)
 
@@ -231,7 +233,7 @@
 
 ## 🔨 Currently Building
 
-- **Flagship 2 — Sales Forecasting & Demand Planning** (due Fri 18 Dec 2026). Built on the real Olist history behind Flagship 1: an 85-week revenue series, stationarity tested, models backtested rolling-origin (plain naive selected, 21.92% MAPE; Holt and SARIMA beat the holdout bar, ETS failed honestly). The 13-week forecast (BRL 3,180,782.67, widening 90% intervals) and stocking memo are validated — every headline reproduces exactly a second way (485 checks). Now building the Streamlit app on top of the verified outputs.
+- **Flagship 3 — Sales Forecasting & Demand Planning** (due Fri 18 Dec 2026). Built on the real Olist history behind Flagship 1: an 85-week revenue series, stationarity tested, models backtested rolling-origin (plain naive selected, 21.92% MAPE; Holt and SARIMA beat the holdout bar, ETS failed honestly). The 13-week forecast (BRL 3,180,782.67, widening 90% intervals) and stocking memo are validated — every headline reproduces exactly a second way (485 checks). The Streamlit app now runs live on top of the verified outputs (all 5 pages screenshotted, 133 checks); final polish before publish.
 - **Next:** Mandi Price Intelligence v3.3, Bijli Map v2.0, Ciral, FoodScope and Zaiqa are live; Loan Payback Calculator is live on GitHub Pages. Mehngai Index, Salary Reality Index and Hostel + Mess Index are live on Netlify; Kiraya Register is next. Ghar ka Register stays on your own computer by design.
 
 ## 📫 Contact
