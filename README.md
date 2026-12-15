@@ -143,6 +143,7 @@
 
 | Project | What it does | Stack | Repo | Live |
 |---------|--------------|-------|------|------|
+| Data Quality Command Center | Paste/upload a CSV, get a scored data-quality report — completeness, uniqueness, validity, consistency, timeliness, column profile, issues by severity, history chart; Pakistan Excel files (semicolon, DD/MM/YYYY, Rs amounts) handled | Node.js · Neon Postgres | [data-quality-command-center](https://github.com/mhkh-stock/data-quality-command-center) | **Live** — [data-quality-command-center-five.vercel.app](https://data-quality-command-center-five.vercel.app) (v1.1.0) |
 | Mandi Price Intelligence | Daily mandi rates for 168 districts across Pakistan — province → district → fruits / vegetables, Urdu units (کلو / درجن), overcharge checker, daily auto-refresh from AMIS Pakistan, district rate-admins, grounded rate chat | Node.js · SQLite | [mandi-price-intelligence](https://github.com/mhkh-stock/mandi-price-intelligence) | [Live site](https://mandi-vercel.vercel.app) (v3.3 live) |
 | Bijli Map | Role-based load-shedding schedules for 168 districts — government admins publish official schedules per district + grid; public login with Gmail + CNIC district check, see only your own district and grid | Node.js · SQLite | [bijli-map](https://github.com/mhkh-stock/bijli-map) | [Live site](https://bijli-vercel.vercel.app) (v2.0 live — private admin codes live) |
 | My Mehngai Index | Personal basket inflation vs the official PBS weekly SPI — 51-item tracker, quintile table, spending-weighted personal inflation | Node.js · SQLite | [mehngai-index](https://github.com/mhkh-stock/mehngai-index) | **Live** — [mehngai-vercel.vercel.app](https://mehngai-vercel.vercel.app) |
@@ -240,7 +241,7 @@
 ## 🔨 Currently Building
 
 - **Flagship 3 — Sales Forecasting & Demand Planning** (due Fri 18 Dec 2026). Built on the real Olist history behind Flagship 1: an 85-week revenue series, stationarity tested, models backtested rolling-origin (plain naive selected, 21.92% MAPE; Holt and SARIMA beat the holdout bar, ETS failed honestly). The 13-week forecast (BRL 3,180,782.67, widening 90% intervals) and stocking memo are validated — every headline reproduces exactly a second way (485 checks). The Streamlit app now runs live on top of the verified outputs (all 5 pages screenshotted, 133 checks); final polish before publish; full sweep re-run 13 Dec — 1,234 checks, 0 failures; Phase F prep done 14 Dec (executive summary, architecture diagram, publish checklist, 21 checks); one-pager done 15 Dec (1 page, 58 checks) — second-pass review + publish remain.
-- **Next:** All 9 real apps — Mandi, Bijli, Mehngai, Salary, Hostel, Ciral, FoodScope, Zaiqa and Kiraya — are live on Vercel with an Update feature; Loan Payback Calculator and this portfolio are live on GitHub Pages. Ghar ka Register stays on your own computer by design.
+- **Next:** All 10 real apps — Data Quality Command Center, Mandi, Bijli, Mehngai, Salary, Hostel, Ciral, FoodScope, Zaiqa and Kiraya — are live on Vercel with an Update feature; Loan Payback Calculator and this portfolio are live on GitHub Pages. Ghar ka Register stays on your own computer by design.
 
 ## 📫 Contact
 
