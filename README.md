@@ -169,7 +169,7 @@
 | Excel Advanced Formulas & Lookups | XLOOKUP, INDEX+MATCH, VLOOKUP, SUMIFS, IFS - 10 live-formula techniques | [mini6-excel-formulas-lookups](https://github.com/mhkh-stock/mini6-excel-formulas-lookups) |
 | Python ETL: API → SQLite | Live weather API → SQLite, 6 Pakistani cities, 16 DQ checks | [mini7-python-etl-api-sqlite](https://github.com/mhkh-stock/mini7-python-etl-api-sqlite) |
 | SQL Date & Time Analysis | MoM/YoY growth, running totals, weekday seasonality, aging buckets | [mini8-sql-date-time-analysis](https://github.com/mhkh-stock/mini8-sql-date-time-analysis) |
-| Power BI One-Pager: Gym Membership | Star-schema model + 9 DAX measures + build guide, 60 members, PKR 1.56M revenue | [mini9-powerbi-gym-one-pager](https://github.com/mhkh-stock/mini9-powerbi-gym-one-pager) |
+| Power BI One-Pager: Gym Membership | Star-schema model + 10 DAX measures + build guide, 60 members, PKR 1.56M revenue | [mini9-powerbi-gym-one-pager](https://github.com/mhkh-stock/mini9-powerbi-gym-one-pager) |
 | SQL Subqueries & EXISTS | Scalar, correlated, IN, EXISTS/NOT EXISTS — 10 business queries, 30 checks | [mini10-sql-subqueries-exists](https://github.com/mhkh-stock/mini10-sql-subqueries-exists) |
 | Excel Pivot Tables & Charts | 10 pivot techniques + 3 native charts on one SAMPLE shop, PKR 346,800 | [mini11-excel-pivot-tables-charts](https://github.com/mhkh-stock/mini11-excel-pivot-tables-charts) |
 | Statistics — Correlation & Regression | Pearson/Spearman + 2 OLS regressions, 24 months SAMPLE data, R² 0.74 | [mini12-statistics-correlation-regression](https://github.com/mhkh-stock/mini12-statistics-correlation-regression) |
