@@ -33,6 +33,7 @@
 | Project | Outcome | Stack |
 |---------|---------|-------|
 | [E-commerce Revenue, Cohort & Churn Analysis](https://github.com/mhkh-stock/f1-ecommerce-revenue-cohort-churn) | Flagship: 98,199 real Olist orders — BRL 13.49M revenue, 69.99% churn, 611 saveable repeat buyers worth BRL 168.5K | SQL · Python · Power BI |
+| [Sales Forecasting & Demand Planning](https://github.com/mhkh-stock/f3-sales-forecasting) | Flagship: 85-week real Olist series, rolling-origin backtest (plain naive selected, 21.92% MAPE), 13-week forecast BRL 3.18M with honest widening intervals + stocking memo + Streamlit app, 1,313 checks | Python (time series) · Streamlit |
 | [Power BI KPI Dashboard](https://github.com/mhkh-stock/p3-powerbi-kpi-dashboard) | Star-schema model + DAX measures; 1,200 orders, PKR 11.8M sales, 45.4% margin, fully explained | Power BI · SQL |
 | [Messy Data Cleaning](https://github.com/mhkh-stock/p2-messy-data-cleaning) | 10,000 dirty rows → 9,258 clean rows + validation report of everything fixed | Python (pandas) |
 | [PDF → Excel Conversion Pipeline](https://github.com/mhkh-stock/p6-pdf-to-excel-conversion) | 5 invoices → 20-line workbook, totals reconciled to the cent | Python (PyMuPDF) |
@@ -57,7 +58,7 @@
 | # | Project | Business question it answers | Tools | Status |
 |---|---------|------------------------------|-------|--------|
 | 1 | [E-commerce Revenue, Cohort & Churn Analysis](https://github.com/mhkh-stock/f1-ecommerce-revenue-cohort-churn) | Where does revenue leak, which customers stay, and what are they worth? | SQL (SQLite) · Python · Power BI | ✅ Live — 27 Nov 2026 |
-| 2 | Sales Forecasting & Demand Planning | What will next quarter sell, and where will we over/under-stock? | Python (time series) · Streamlit | 📅 Dec 2026 |
+| 2 | [Sales Forecasting & Demand Planning](https://github.com/mhkh-stock/f3-sales-forecasting) | What will next quarter sell, and where will we over/under-stock? | Python (time series) · Streamlit | ✅ Live — 18 Dec 2026 |
 | 3 | Marketing Funnel & A/B Test Analysis | Which channel brings customers who actually stay — and did the test really win? | SQL · Python (statistics) · BI | 📅 Jan 2027 |
 | 4 | Job Market Intelligence Pipeline | Which data skills are employers asking for *this month*? (self-updating ETL) | Python ETL · SQL database · Streamlit | 📅 Feb 2027 |
 | 5 | Customer Churn Prediction | Who is about to leave, why, and what offer saves them? | Python ML · SHAP · Streamlit | 📅 Mar 2027 |
@@ -119,6 +120,7 @@
 | Marketing Funnel & Conversion Pack | Sessions→sales funnel by channel — Multan Bazaar Online SAMPLE, 90 days, 746,782 sessions → 41,607 orders (CR 5.57%), net PKR 176.06M; TikTok ROAS 0.80x losing money (CAC PKR 3,241 > net AOV), WhatsApp best CR 12.42%, platform attribution overclaim +19.8% caught, tracking gap flagged, 1,265 checks | Python · SQL · SQLite · Excel | [p50-marketing-funnel-conversion-pack](https://github.com/mhkh-stock/p50-marketing-funnel-conversion-pack) |
 | KPI Anomaly Detection & Alerting Pack | Daily KPI watch — Sargodha General Wholesale SAMPLE, 180 days / 5 KPIs, robust median-MAD + EWMA detector caught 7/7 planted events (precision 0.886, 0 false alarms on salary-week peaks), naive rules shown false-alarming on Sundays, alert runbook, simulated alerts stated, 7,342 checks | Python · SQL · SQLite · Excel | [p51-kpi-anomaly-detection-alerting-pack](https://github.com/mhkh-stock/p51-kpi-anomaly-detection-alerting-pack) |
 | AI-Ready Data Preparation Pack | Messy knowledge base → AI-ready corpus — Gujranwala HomeCart Online SAMPLE, 495 docs → 365 kept (exact + near-dedupe, stale/stub drops), 143 PII items redacted, 890 chunks with metadata, leakage-free train/dev/test split, labelled eval set with plain-BM25 baseline hit@5 1.00 (no embedding/LLM run, stated), readiness 75.5 → 99.2, 2,912 checks | Python · SQL · SQLite · Excel | [p52-ai-ready-data-preparation-pack](https://github.com/mhkh-stock/p52-ai-ready-data-preparation-pack) |
+| DuckDB + Parquet Analytics Lakehouse Pack | Files/API → partitioned Parquet lake → DuckDB SQL marts — Bahawalpur Home & Kitchen Wholesale SAMPLE, 9,009 raw lines → 8,702 silver, revenue PKR 439.54M, every planted defect accounted for, partition pruning proven (1/6 files scanned), Parquet 6.47× smaller than flat CSV, DuckDB 7.5 ms vs pandas-CSV 30.9 ms benchmark (small SAMPLE, stated), 113 checks | Python · DuckDB · Parquet · SQL · Excel | [p53-duckdb-parquet-lakehouse-pack](https://github.com/mhkh-stock/p53-duckdb-parquet-lakehouse-pack) |
 ### 🎓 Internship Work — Arch Technologies, Data Science (Month 1)
 
 | Project | What I did | Tools | Repo |
@@ -243,7 +245,7 @@
 
 ## 🔨 Currently Building
 
-- **Flagship 3 — Sales Forecasting & Demand Planning** (due Fri 18 Dec 2026). Built on the real Olist history behind Flagship 1: an 85-week revenue series, stationarity tested, models backtested rolling-origin (plain naive selected, 21.92% MAPE; Holt and SARIMA beat the holdout bar, ETS failed honestly). The 13-week forecast (BRL 3,180,782.67, widening 90% intervals) and stocking memo are validated — every headline reproduces exactly a second way (485 checks). The Streamlit app now runs live on top of the verified outputs (all 5 pages screenshotted, 133 checks); final polish before publish; full sweep re-run 13 Dec — 1,234 checks, 0 failures; Phase F prep done 14 Dec (executive summary, architecture diagram, publish checklist, 21 checks); one-pager done 15 Dec (1 page, 58 checks); second-pass review done 16 Dec and final review done 17 Dec (full sweep re-run both days, 1,313 checks, 0 failures) — publish Fri 18 Dec remains.
+- **Flagship 3 — Sales Forecasting & Demand Planning is LIVE** (18 Dec 2026, [f3-sales-forecasting](https://github.com/mhkh-stock/f3-sales-forecasting)): 85-week real Olist series, rolling-origin backtest (plain naive selected, 21.92% MAPE; Holt/SARIMA beat the holdout bar, ETS failed honestly), 13-week forecast BRL 3,180,782.67 with widening 90% intervals, stocking memo, Streamlit app run live locally — 1,313 checks, 0 failures. **Next:** KPI Command Center full-stack app (publishes Sat 26 Dec 2026; design, schema, SAMPLE data and profile/validator logic done, API next), then Flagship 4 — Marketing Funnel & A/B Test Analysis (due Fri 15 Jan 2027).
 - **Next:** All 10 real apps — Data Quality Command Center, Mandi, Bijli, Mehngai, Salary, Hostel, Ciral, FoodScope, Zaiqa and Kiraya — are live on Vercel with an Update feature; Loan Payback Calculator and this portfolio are live on GitHub Pages. Ghar ka Register stays on your own computer by design.
 
 ## 📫 Contact
