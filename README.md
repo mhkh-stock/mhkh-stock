@@ -34,6 +34,8 @@
 |---------|---------|-------|
 | [E-commerce Revenue, Cohort & Churn Analysis](https://github.com/mhkh-stock/f1-ecommerce-revenue-cohort-churn) | Flagship: 98,199 real Olist orders — BRL 13.49M revenue, 69.99% churn, 611 saveable repeat buyers worth BRL 168.5K | SQL · Python · Power BI |
 | [Sales Forecasting & Demand Planning](https://github.com/mhkh-stock/f3-sales-forecasting) | Flagship: 85-week real Olist series, rolling-origin backtest (plain naive selected, 21.92% MAPE), 13-week forecast BRL 3.18M with honest widening intervals + stocking memo + Streamlit app, 1,313 checks | Python (time series) · Streamlit |
+| [Data Quality Command Center](https://github.com/mhkh-stock/data-quality-command-center) | Live full-stack app: paste/upload a CSV, get a scored data-quality report with history — tested on real Titanic and Olist data, Update feature included | Node.js · Neon Postgres · Vercel |
+| [DuckDB + Parquet Analytics Lakehouse](https://github.com/mhkh-stock/p53-duckdb-parquet-lakehouse-pack) | Latest pack: partitioned Parquet lake, DuckDB SQL marts, partition pruning proven, 113 checks (SAMPLE) | DuckDB · Parquet · SQL |
 | [Power BI KPI Dashboard](https://github.com/mhkh-stock/p3-powerbi-kpi-dashboard) | Star-schema model + DAX measures; 1,200 orders, PKR 11.8M sales, 45.4% margin, fully explained | Power BI · SQL |
 | [Messy Data Cleaning](https://github.com/mhkh-stock/p2-messy-data-cleaning) | 10,000 dirty rows → 9,258 clean rows + validation report of everything fixed | Python (pandas) |
 | [PDF → Excel Conversion Pipeline](https://github.com/mhkh-stock/p6-pdf-to-excel-conversion) | 5 invoices → 20-line workbook, totals reconciled to the cent | Python (PyMuPDF) |
@@ -50,6 +52,8 @@
 ---
 
 ## 📚 Project Library
+
+**87 data projects live** — 2 flagships, 53 paid/client-style packs (P1–P53) and 32 mini skill packs, in order below, plus internships, live apps and foundations.
 
 *Every project uses the same structure, so anything here can be picked up and run in minutes: `README` (business question → key findings) · `data/` · `src/` (pipeline + data-quality checks) · `sql/` · `dashboard/` · `outputs/` (one-page summary).*
 
@@ -135,6 +139,15 @@
 | Mandi Prices — Exploratory Data Analysis | EDA on Pakistan mandi (wholesale market) crop prices from my own Mandi Price Intelligence data | Python · pandas · Jupyter | [CodeAlpha_EDA_Mandi_Prices](https://github.com/mhkh-stock/CodeAlpha_EDA_Mandi_Prices) |
 | Mandi Prices — Data Visualization | Data-visualisation charts of Pakistan mandi crop prices | Python · Matplotlib · Jupyter | [CodeAlpha_Data_Visualization_Mandi](https://github.com/mhkh-stock/CodeAlpha_Data_Visualization_Mandi) |
 
+### 🎓 Internship Work — IT Simplera, Python (Batch 2)
+
+| Project | What I did | Tools | Repo |
+|---------|------------|-------|------|
+| Week 1 — Expense & Budget CLI | Personal expense and budget analyser in the terminal | Python | [week1-expense-cli](https://github.com/mhkh-stock/week1-expense-cli) |
+| Week 2 — Inventory & Order System | Modular inventory and order management — OOP, exceptions, file persistence | Python | [week2-inventory-system](https://github.com/mhkh-stock/week2-inventory-system) |
+| Week 3 — Clinic Records System | Clinic appointment and patient records on SQLite | Python · SQLite | [week3-clinic-sqlite](https://github.com/mhkh-stock/week3-clinic-sqlite) |
+| Week 4 — Logistics Quote API | Multi-currency exchange and weather-aware logistics quote API | Python · FastAPI | [week4-logistics-quote-api](https://github.com/mhkh-stock/week4-logistics-quote-api) |
+
 ### 🎓 University Team Project — Agri-Grid (UET)
 
 | Project | My role | What it is | Repo |
@@ -143,20 +156,20 @@
 
 ### 🌐 Live Web Applications — full-stack products
 
-*Complete, working websites — not demos. Each one runs on Node.js + SQLite with zero dependencies, has its own public code, and a live site where one is available, each one built for a real Pakistan-specific gap where I could not find a structured, verified equivalent.*
+*Complete, working websites — not demos. Each one has its own public code and a live site where one is available, with an Update feature so new versions reach users in one tap. Most were built for a real Pakistan-specific gap where I could not find a structured, verified equivalent.*
 
 | Project | What it does | Stack | Repo | Live |
 |---------|--------------|-------|------|------|
 | Data Quality Command Center | Paste/upload a CSV, get a scored data-quality report — completeness, uniqueness, validity, consistency, timeliness, column profile, issues by severity, history chart; Pakistan Excel files (semicolon, DD/MM/YYYY, Rs amounts) handled | Node.js · Neon Postgres | [data-quality-command-center](https://github.com/mhkh-stock/data-quality-command-center) | **Live** — [data-quality-command-center-five.vercel.app](https://data-quality-command-center-five.vercel.app) (v1.1.0) |
-| Mandi Price Intelligence | Daily mandi rates for 168 districts across Pakistan — province → district → fruits / vegetables, Urdu units (کلو / درجن), overcharge checker, daily auto-refresh from AMIS Pakistan, district rate-admins, grounded rate chat | Node.js · SQLite | [mandi-price-intelligence](https://github.com/mhkh-stock/mandi-price-intelligence) | [Live site](https://mandi-vercel.vercel.app) (v3.3 live) |
-| Bijli Map | Role-based load-shedding schedules for 168 districts — government admins publish official schedules per district + grid; public login with Gmail + CNIC district check, see only your own district and grid | Node.js · SQLite | [bijli-map](https://github.com/mhkh-stock/bijli-map) | [Live site](https://bijli-vercel.vercel.app) (v2.0 live — private admin codes live) |
+| Mandi Price Intelligence | Daily mandi rates for 168 districts across Pakistan — province → district → fruits / vegetables, Urdu units (کلو / درجن), overcharge checker, daily auto-refresh from AMIS Pakistan, district rate-admins, grounded rate chat | Node.js · SQLite | [mandi-price-intelligence](https://github.com/mhkh-stock/mandi-price-intelligence) | [Live site](https://mandi-vercel.vercel.app) |
+| Bijli Map | Role-based load-shedding schedules for 168 districts — government admins publish official schedules per district + grid; public login with Gmail + CNIC district check, see only your own district and grid | Node.js · SQLite | [bijli-map](https://github.com/mhkh-stock/bijli-map) | [Live site](https://bijli-vercel.vercel.app) |
 | My Mehngai Index | Personal basket inflation vs the official PBS weekly SPI — 51-item tracker, quintile table, spending-weighted personal inflation | Node.js · SQLite | [mehngai-index](https://github.com/mhkh-stock/mehngai-index) | **Live** — [mehngai-vercel.vercel.app](https://mehngai-vercel.vercel.app) |
 | Salary Reality Index | Anonymous salary reports with admin approval, medians by role / city / experience, plus published reference figures with source and sample size | Node.js · SQLite | [salary-reality-index](https://github.com/mhkh-stock/salary-reality-index) | **Live** — [salary-vercel.vercel.app](https://salary-vercel.vercel.app) |
 | Hostel + Mess Index | Verified vs listed hostel rents + mess rates by university area, price history on every change, monthly total calculator | Node.js · SQLite | [hostel-mess-index](https://github.com/mhkh-stock/hostel-mess-index) | **Live** — [hostel-vercel.vercel.app](https://hostel-vercel.vercel.app) |
 | Loan Payback Calculator | What a loan from a Pakistani app really costs — 51 presets across banks, wallets, BNPL and licensed nano apps, late fees over time | Node.js · SQLite | [loan-payback-calculator](https://github.com/mhkh-stock/loan-payback-calculator) | [Live site](https://mhkh-stock.github.io/loan-payback-calculator/) (live on GitHub Pages) |
 | Ghar ka Register | One private, PIN-locked home book for a Pakistani household — staff pay and advances, daily deliveries, money lent and borrowed, bill due dates, documents and their expiry, and the medicine cabinet — free, local-first, nothing ever leaves the device | Node.js · SQLite | [ghar-ka-register](https://github.com/mhkh-stock/ghar-ka-register) | Runs on your own computer by design — private, local-first, no server |
-| Ciral | Pakistani e-commerce store + admin — products, cart, COD / bank / JazzCash / Easypaisa, admin panel | Node.js · SQLite | [ciral-ecommerce](https://github.com/mhkh-stock/ciral-ecommerce) | [Live site](https://ciral-vercel.vercel.app) (v3.0.1 live) |
-| FoodScope | Pakistani food-vendor directory — search, category / city filters, menus in PKR, gallery, ratings, reviews | Node.js · SQLite | [foodscope](https://github.com/mhkh-stock/foodscope) | [Live site](https://foodscope-vercel.vercel.app) (v2 live) |
+| Ciral | Pakistani e-commerce store + admin — products, cart, COD / bank / JazzCash / Easypaisa, admin panel | Node.js · SQLite | [ciral-ecommerce](https://github.com/mhkh-stock/ciral-ecommerce) | [Live site](https://ciral-vercel.vercel.app) |
+| FoodScope | Pakistani food-vendor directory — search, category / city filters, menus in PKR, gallery, ratings, reviews | Node.js · SQLite | [foodscope](https://github.com/mhkh-stock/foodscope) | [Live site](https://foodscope-vercel.vercel.app) |
 | Zaiqa | Pakistani food-business directory with WhatsApp ordering — dish search with PKR prices, opening hours with live Open-now badge, saved favourites, verified + Halal badges | Node.js · SQLite | [zaiqa](https://github.com/mhkh-stock/zaiqa) | [Live site](https://zaiqa-vercel.vercel.app) |
 | Kiraya Register | Owner + tenant rent book — house codes, monthly bills, paid-bill photo proof, receipts, WhatsApp-like chat | Node.js · SQLite | [kiraya-register](https://github.com/mhkh-stock/kiraya-register) | **Live** — [kiraya-register-vercel.vercel.app](https://kiraya-register-vercel.vercel.app) |
 
