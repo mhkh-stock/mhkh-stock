@@ -35,7 +35,7 @@
 | [E-commerce Revenue, Cohort & Churn Analysis](https://github.com/mhkh-stock/f1-ecommerce-revenue-cohort-churn) | Flagship: 98,199 real Olist orders — BRL 13.49M revenue, 69.99% churn, 611 saveable repeat buyers worth BRL 168.5K | SQL · Python · Power BI |
 | [Sales Forecasting & Demand Planning](https://github.com/mhkh-stock/f3-sales-forecasting) | Flagship: 85-week real Olist series, rolling-origin backtest (plain naive selected, 21.92% MAPE), 13-week forecast BRL 3.18M with honest widening intervals + stocking memo + Streamlit app, 1,358 checks | Python (time series) · Streamlit |
 | [Data Quality Command Center](https://github.com/mhkh-stock/data-quality-command-center) | Live full-stack app: paste/upload a CSV, get a scored data-quality report with history — tested on real Titanic and Olist data, Update feature included | Node.js · Neon Postgres · Vercel |
-| [DuckDB + Parquet Analytics Lakehouse](https://github.com/mhkh-stock/p53-duckdb-parquet-lakehouse-pack) | Latest pack: partitioned Parquet lake, DuckDB SQL marts, partition pruning proven, 149 checks (SAMPLE) | DuckDB · Parquet · SQL |
+| [Text-to-SQL Evaluation & Query Review](https://github.com/mhkh-stock/p54-text-to-sql-evaluation-pack) | Latest pack: 30 AI-drafted SQL queries scored against gold — 6/30 correct before review, 30/30 after correction, 154 checks (SAMPLE, no LLM run — stated) | SQL · Python · SQLite |
 | [Power BI KPI Dashboard](https://github.com/mhkh-stock/p3-powerbi-kpi-dashboard) | Star-schema model + DAX measures; 1,200 orders, PKR 11.8M sales, 45.4% margin, fully explained | Power BI · SQL |
 | [Messy Data Cleaning](https://github.com/mhkh-stock/p2-messy-data-cleaning) | 10,000 dirty rows → 9,258 clean rows + validation report of everything fixed | Python (pandas) |
 | [PDF → Excel Conversion Pipeline](https://github.com/mhkh-stock/p6-pdf-to-excel-conversion) | 5 invoices → 20-line workbook, totals reconciled to the cent | Python (PyMuPDF) |
@@ -53,7 +53,7 @@
 
 ## 📚 Project Library
 
-**87 data projects live** — 2 flagships, 53 paid/client-style packs (P1–P53) and 32 mini skill packs, in order below, plus internships, live apps and foundations.
+**89 data projects live** — 2 flagships, 54 paid/client-style packs (P1–P54) and 33 mini skill packs, in order below, plus internships, live apps and foundations.
 
 *Every project uses the same structure, so anything here can be picked up and run in minutes: `README` (business question → key findings) · `data/` · `src/` (pipeline + data-quality checks) · `sql/` · `dashboard/` · `outputs/` (one-page summary).*
 
@@ -125,6 +125,7 @@
 | KPI Anomaly Detection & Alerting Pack | Daily KPI watch — Sargodha General Wholesale SAMPLE, 180 days / 5 KPIs, robust median-MAD + EWMA detector caught 7/7 planted events (precision 0.886, 0 false alarms on salary-week peaks), naive rules shown false-alarming on Sundays, alert runbook, simulated alerts stated, 7,342 checks | Python · SQL · SQLite · Excel | [p51-kpi-anomaly-detection-alerting-pack](https://github.com/mhkh-stock/p51-kpi-anomaly-detection-alerting-pack) |
 | AI-Ready Data Preparation Pack | Messy knowledge base → AI-ready corpus — Gujranwala HomeCart Online SAMPLE, 495 docs → 365 kept (exact + near-dedupe, stale/stub drops), 143 PII items redacted, 890 chunks with metadata, leakage-free train/dev/test split, labelled eval set with plain-BM25 baseline hit@5 1.00 (no embedding/LLM run, stated), readiness 75.5 → 99.2, 2,947 checks | Python · SQL · SQLite · Excel | [p52-ai-ready-data-preparation-pack](https://github.com/mhkh-stock/p52-ai-ready-data-preparation-pack) |
 | DuckDB + Parquet Analytics Lakehouse Pack | Files/API → partitioned Parquet lake → DuckDB SQL marts — Bahawalpur Home & Kitchen Wholesale SAMPLE, 9,009 raw lines → 8,702 silver, revenue PKR 439.54M, every planted defect accounted for, partition pruning proven (1/6 files scanned), silver Parquet 7.03× smaller than flat CSV, DuckDB 14.7 ms vs pandas-CSV 83.2 ms benchmark (small SAMPLE, stated), 149 checks | Python · DuckDB · Parquet · SQL · Excel | [p53-duckdb-parquet-lakehouse-pack](https://github.com/mhkh-stock/p53-duckdb-parquet-lakehouse-pack) |
+| Text-to-SQL Evaluation & Query Review Pack | AI-drafted SQL scored, corrected and regression-tested — Karwan General Trading Wholesale SAMPLE, 30 questions / 12 defect categories, candidate pass 6/30 (20.0%) → corrected 30/30 (100%), 23 silently wrong, median scalar error 39.81%, read-only SQL safety guard, net completed revenue PKR 497.02M reconciled, 154 checks (candidate SQL hand-written/simulated, no LLM run — stated) | SQL · Python · SQLite · Excel | [p54-text-to-sql-evaluation-pack](https://github.com/mhkh-stock/p54-text-to-sql-evaluation-pack) |
 ### 🎓 Internship Work — Arch Technologies, Data Science (Month 1)
 
 | Project | What I did | Tools | Repo |
@@ -209,6 +210,7 @@
 | SQL dbt-Style Modelling & Tests | dbt concepts in plain SQL on SQLite (real dbt not run, stated) — Sawan Traders SAMPLE, staging→marts, 70 tests (68 pass / 1 warn / 1 planted fail), incremental merge idempotent + reconciles to full refresh, recognised revenue PKR 41,164,249, 432 checks | [mini30-sql-dbt-style-modelling-tests](https://github.com/mhkh-stock/mini30-sql-dbt-style-modelling-tests) |
 | SQL Cohort Retention | Cohort triangles, retention curves and LTV by cohort in pure SQL — Bannu Bazaar Online SAMPLE, 1,499 cohort customers / 18 cohorts, pooled retention m1 22.85% · m6 14.61% · m12 10.44%, promo-cohort and bulk-buyer traps caught, censored cells blank never zero, 1,230 checks | [mini31-sql-cohort-retention](https://github.com/mhkh-stock/mini31-sql-cohort-retention) |
 | SQL Query Optimisation & EXPLAIN | 10 slow→fast lessons with EXPLAIN QUERY PLAN proof — Swat Valley Stores SAMPLE, 92,378 order lines, biggest cut 20,020 → 20 rows examined (1,001×, keyset pagination) with identical results, NULL NOT IN trap, sargable predicates, covering indexes, keyset pagination, index write-cost measured, 473 checks | [mini32-sql-query-optimisation-explain](https://github.com/mhkh-stock/mini32-sql-query-optimisation-explain) |
+| Python Polars + DuckDB Fast Analytics | 10 lazy/expression lessons, each proven Polars == DuckDB by hash — Kestrel & Pine Outfitters SAMPLE, 280,000 order lines in Parquet, pushdown plan evidence, asof joins, streaming, Arrow interchange, honest benchmark (Polars/DuckDB tied within noise, ~2–3× pandas on these tasks, machine-dependent), recognised revenue PKR 16,270.11M, 69 checks | [mini33-polars-duckdb-fast-analytics](https://github.com/mhkh-stock/mini33-polars-duckdb-fast-analytics) |
 
 ### 🐍 Foundations
 
@@ -258,7 +260,7 @@
 
 ## 🔨 Currently Building
 
-- **Flagship 3 — Sales Forecasting & Demand Planning is LIVE** (18 Dec 2026, [f3-sales-forecasting](https://github.com/mhkh-stock/f3-sales-forecasting)): 85-week real Olist series, rolling-origin backtest (plain naive selected, 21.92% MAPE; Holt/SARIMA beat the holdout bar, ETS failed honestly), 13-week forecast BRL 3,180,782.67 with widening 90% intervals, stocking memo, Streamlit app run live locally — 1,358 checks, 0 failures. **Next:** KPI Command Center full-stack app (publishes Sat 26 Dec 2026; design, schema, SAMPLE data and profile/validator logic done, API next), then Flagship 4 — Marketing Funnel & A/B Test Analysis (due Fri 15 Jan 2027).
+- **Flagship 3 — Sales Forecasting & Demand Planning is LIVE** (18 Dec 2026, [f3-sales-forecasting](https://github.com/mhkh-stock/f3-sales-forecasting)): 85-week real Olist series, rolling-origin backtest (plain naive selected, 21.92% MAPE; Holt/SARIMA beat the holdout bar, ETS failed honestly), 13-week forecast BRL 3,180,782.67 with widening 90% intervals, stocking memo, Streamlit app run live locally — 1,358 checks, 0 failures. **Next:** KPI Command Center full-stack app (publishes Sat 26 Dec 2026; design, schema, SAMPLE data, profile/validator logic and API done — 56/56 tests, frontend next), then Flagship 4 — Marketing Funnel & A/B Test Analysis (due Fri 15 Jan 2027).
 - **Next:** All 10 real apps — Data Quality Command Center, Mandi, Bijli, Mehngai, Salary, Hostel, Ciral, FoodScope, Zaiqa and Kiraya — are live on Vercel with an Update feature; Loan Payback Calculator and this portfolio are live on GitHub Pages. Ghar ka Register stays on your own computer by design.
 
 ## 📫 Contact
