@@ -53,7 +53,7 @@
 
 ## 📚 Project Library
 
-**89 data projects live** — 2 flagships, 54 paid/client-style packs (P1–P54) and 33 mini skill packs, in order below, plus internships, live apps and foundations.
+**91 data projects live** — 2 flagships, 56 paid/client-style packs (P1–P56) and 33 mini skill packs, in order below, plus internships, live apps and foundations.
 
 *Every project uses the same structure, so anything here can be picked up and run in minutes: `README` (business question → key findings) · `data/` · `src/` (pipeline + data-quality checks) · `sql/` · `dashboard/` · `outputs/` (one-page summary).*
 
@@ -126,6 +126,8 @@
 | AI-Ready Data Preparation Pack | Messy knowledge base → AI-ready corpus — Gujranwala HomeCart Online SAMPLE, 495 docs → 365 kept (exact + near-dedupe, stale/stub drops), 143 PII items redacted, 890 chunks with metadata, leakage-free train/dev/test split, labelled eval set with plain-BM25 baseline hit@5 1.00 (no embedding/LLM run, stated), readiness 75.5 → 99.2, 2,947 checks | Python · SQL · SQLite · Excel | [p52-ai-ready-data-preparation-pack](https://github.com/mhkh-stock/p52-ai-ready-data-preparation-pack) |
 | DuckDB + Parquet Analytics Lakehouse Pack | Files/API → partitioned Parquet lake → DuckDB SQL marts — Bahawalpur Home & Kitchen Wholesale SAMPLE, 9,009 raw lines → 8,702 silver, revenue PKR 439.54M, every planted defect accounted for, partition pruning proven (1/6 files scanned), silver Parquet 7.03× smaller than flat CSV, DuckDB 14.7 ms vs pandas-CSV 83.2 ms benchmark (small SAMPLE, stated), 149 checks | Python · DuckDB · Parquet · SQL · Excel | [p53-duckdb-parquet-lakehouse-pack](https://github.com/mhkh-stock/p53-duckdb-parquet-lakehouse-pack) |
 | Text-to-SQL Evaluation & Query Review Pack | AI-drafted SQL scored, corrected and regression-tested — Karwan General Trading Wholesale SAMPLE, 30 questions / 12 defect categories, candidate pass 6/30 (20.0%) → corrected 30/30 (100%), 23 silently wrong, median scalar error 39.81%, read-only SQL safety guard, net completed revenue PKR 497.02M reconciled, 154 checks (candidate SQL hand-written/simulated, no LLM run — stated) | SQL · Python · SQLite · Excel | [p54-text-to-sql-evaluation-pack](https://github.com/mhkh-stock/p54-text-to-sql-evaluation-pack) |
+| Customer Identity Resolution & Golden Record Pack | One true customer record from 3 messy systems — Shalimar Home Store SAMPLE, 3,014 source records → 1,450 golden records (1,200 true customers), precision 100% / recall 80.03% / F1 88.91% scored against synthetic ground truth, 371-pair human review queue, 0/40 shared-family-phone traps auto-merged, repeat-buyer rate 59.60% → 81.04%, revenue PKR 35.62M reconciled, 210 checks | Python · SQL · SQLite · Excel | [p55-customer-identity-resolution-pack](https://github.com/mhkh-stock/p55-customer-identity-resolution-pack) |
+| Warehouse Cost & Query Performance Optimisation Pack | Same answers, lower bill, faster — Falcon Traders Wholesale SAMPLE, 494,515 order lines, 10-query workload 14,484 ms → 598 ms (24.2×), slowest query 4,868 → 27.6 ms, 8/10 answers hash-identical and 2 wrong-answer traps caught (NOT IN returns 0 vs true 784; join fan-out overstates revenue +60.08%), illustrative cost model with stated assumptions, 227 checks | SQL · Python · SQLite · Excel | [p56-warehouse-cost-optimisation-pack](https://github.com/mhkh-stock/p56-warehouse-cost-optimisation-pack) |
 ### 🎓 Internship Work — Arch Technologies, Data Science (Month 1)
 
 | Project | What I did | Tools | Repo |
@@ -260,7 +262,7 @@
 
 ## 🔨 Currently Building
 
-- **Flagship 3 — Sales Forecasting & Demand Planning is LIVE** (18 Dec 2026, [f3-sales-forecasting](https://github.com/mhkh-stock/f3-sales-forecasting)): 85-week real Olist series, rolling-origin backtest (plain naive selected, 21.92% MAPE; Holt/SARIMA beat the holdout bar, ETS failed honestly), 13-week forecast BRL 3,180,782.67 with widening 90% intervals, stocking memo, Streamlit app run live locally — 1,358 checks, 0 failures. **Next:** KPI Command Center full-stack app (publishes Sat 26 Dec 2026; design, schema, SAMPLE data, profile/validator logic and API done — 56/56 tests, frontend next), then Flagship 4 — Marketing Funnel & A/B Test Analysis (due Fri 15 Jan 2027).
+- **Flagship 3 — Sales Forecasting & Demand Planning is LIVE** (18 Dec 2026, [f3-sales-forecasting](https://github.com/mhkh-stock/f3-sales-forecasting)): 85-week real Olist series, rolling-origin backtest (plain naive selected, 21.92% MAPE; Holt/SARIMA beat the holdout bar, ETS failed honestly), 13-week forecast BRL 3,180,782.67 with widening 90% intervals, stocking memo, Streamlit app run live locally — 1,358 checks, 0 failures. **Next:** KPI Command Center full-stack app (publishes Sat 26 Dec 2026; design, schema, SAMPLE data, API and frontend done — 61/61 tests, local live smoke verified, deploy next), then Flagship 4 — Marketing Funnel & A/B Test Analysis (due Fri 15 Jan 2027; Phase A definitions + pre-registered experiment plan done).
 - **Next:** All 10 real apps — Data Quality Command Center, Mandi, Bijli, Mehngai, Salary, Hostel, Ciral, FoodScope, Zaiqa and Kiraya — are live on Vercel with an Update feature; Loan Payback Calculator and this portfolio are live on GitHub Pages. Ghar ka Register stays on your own computer by design.
 
 ## 📫 Contact
