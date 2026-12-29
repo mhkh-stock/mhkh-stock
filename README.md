@@ -54,7 +54,7 @@
 
 ## 📚 Project Library
 
-**106 data projects live** — 2 flagships, 65 paid/client-style packs (P1–P65) and 39 mini skill packs, in order below, plus internships, live apps and foundations.
+**108 data projects live** — 2 flagships, 66 paid/client-style packs (P1–P66) and 40 mini skill packs, in order below, plus internships, live apps and foundations.
 
 *Every project uses the same structure, so anything here can be picked up and run in minutes: `README` (business question → key findings) · `data/` · `src/` (pipeline + data-quality checks) · `sql/` · `dashboard/` · `outputs/` (one-page summary).*
 
